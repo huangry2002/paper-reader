@@ -1,2 +1,2 @@
 # paper-reader
-个人文献阅读笔记
+A personal literature reading log
