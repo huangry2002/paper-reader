@@ -150,6 +150,7 @@
 - [scPRINT](https://doi.org/10.1038/s41467-025-58699-1) · Kalfon J · Nat Commun, 2025
 - [Nicheformer](https://doi.org/10.1038/s41592-025-02814-z) · Tejada-Lapuerta A · Nat Methods, 2025
 - [UCE](https://doi.org/10.1038/s41586-026-10689-z) · Rosen Y · Nature, 2026
+- [PRIMORA](https://doi.org/10.64898/2026.12.10.773106) · Xu W · bioRxiv 预印本, 2026
 
 ## Benchmark
 
