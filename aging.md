@@ -20,14 +20,14 @@
 - [EndoSen](https://doi.org/10.1111/acel.14240) · Guduric-Fuchs J · Aging Cell, 2024
 - [SenFlag](https://doi.org/10.1038/s44318-026-00845-6) · Altulea A · EMBO J, 2026
 
-## 衰老评分
+## 衰老细胞打分算法
 
 - [ssGSEA](https://doi.org/10.1038/nature08460) · Barbie DA · Nature, 2009
 - [AUCell](https://doi.org/10.1038/nmeth.4463) · Aibar S · Nat Methods, 2017
 - [UCell](https://doi.org/10.1016/j.csbj.2021.06.043) · Andreatta M · Comput Struct Biotechnol J, 2021
 - [ICE](https://doi.org/10.1186/s13059-026-03997-0) · Xu P · Genome Biol, 2026
 
-## 衰老算法
+## 衰老细胞识别算法
 
 - [SenCID](https://doi.org/10.1016/j.cmet.2024.03.009) · Tao W · Cell Metab, 2024
 - [SenePy](https://doi.org/10.1038/s41467-025-57047-7) · Sanborn MA · Nat Commun, 2025
