@@ -33,6 +33,7 @@
 
 - [SenCID](https://doi.org/10.1016/j.cmet.2024.03.009) · Tao W · Cell Metab, 2024
 - [SenePy](https://doi.org/10.1038/s41467-025-57047-7) · Sanborn MA · Nat Commun, 2025
+- [SenPred](https://doi.org/10.1186/s13073-024-01418-0) · Bethany K Hughes · Genome Medicine, 2025
 - [DeepScence](https://doi.org/10.1016/j.xgen.2025.101035) · Qu Y · Cell Genom, 2025
 
 ## Bulk RNA-seq
