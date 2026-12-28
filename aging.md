@@ -3,6 +3,7 @@
 - [Hallmarks of aging: An expanding universe](https://doi.org/10.1016/j.cell.2022.11.001) · López-Otín C · Cell, 2023
 - [Guidelines for minimal information on cellular senescence experimentation in vivo](https://doi.org/10.1016/j.cell.2024.05.059) · Ogrodnik M · Cell, 2024
 - [SenNet recommendations for detecting senescent cells in different tissues](https://doi.org/10.1038/s41580-024-00738-8) · Suryadevara V · Nat Rev Mol Cell Biol, 2024
+- [Single-cell RNA sequencing reveals a quiescence-senescence continuum and distinct senotypes following chemotherapy](https://doi.org/10.1038/s41467-025-66836-z) · Brianna F · Nat Commun, 2025
 - [Advancing biological understanding of cellular senescence with computational multiomics](https://doi.org/10.1038/s41588-025-02314-y) · Sheng Li · Nat Genet, 2025
 - [Senescence as a therapeutic target in cancer and age-related diseases](https://doi.org/10.1038/s41573-024-01074-4) · McHugh D · Nat Rev Drug Discov, 2025
 - [Universal transcriptomic hallmarks of mammalian ageing and mortality](https://doi.org/10.1038/s41586-026-10542-3) · Tyshkovskiy A · Nature, 2026
