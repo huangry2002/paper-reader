@@ -5,6 +5,7 @@
 - [SenNet recommendations for detecting senescent cells in different tissues](https://doi.org/10.1038/s41580-024-00738-8) · Suryadevara V · Nat Rev Mol Cell Biol, 2024
 - [Senescence as a therapeutic target in cancer and age-related diseases](https://doi.org/10.1038/s41573-024-01074-4) · McHugh D · Nat Rev Drug Discov, 2025
 - [Universal transcriptomic hallmarks of mammalian ageing and mortality](https://doi.org/10.1038/s41586-026-10542-3) · Tyshkovskiy A · Nature, 2026
+- [Machine Learning Approaches For Cellular Senescence Detection: Integrating Morphology, Multi-Omics and Computational Insight](https://doi.org/10.1111/acel.70894) · Judeh R · Aging Cell, 2027
 
 ## 衰老基因集
 
